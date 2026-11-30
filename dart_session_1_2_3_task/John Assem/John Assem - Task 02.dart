@@ -130,5 +130,5 @@ void main() {
   print("}\n");
 
   // Bonus
-  print("Average estimated study time: ${totalTimeBy(items, (item) => true) / items.length}");
+  print("Average estimated study time: ${totalTimeBy(items, (item) => true) / items.length} min");
 }
